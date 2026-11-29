@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.10.23",
-  "lastUpdated": "2026-10-23T18:00:00Z",
+  "version": "2026.11.29",
+  "lastUpdated": "2026-11-29T14:22:00Z",
   "cards": [
     {
       "id": "american-express-platinum-card",
@@ -3548,7 +3548,7 @@
         }
       ],
       "baseEarnRate": 1,
-      "rewardProgram": "Other",
+      "rewardProgram": "JetBlue TrueBlue",
       "affiliateUrl": null,
       "colorHex": "003876",
       "benefits": [
@@ -3626,7 +3626,7 @@
         }
       ],
       "baseEarnRate": 1,
-      "rewardProgram": "Other",
+      "rewardProgram": "JetBlue TrueBlue",
       "affiliateUrl": null,
       "colorHex": "005DA0",
       "benefits": [
@@ -3716,7 +3716,7 @@
         }
       ],
       "baseEarnRate": 1,
-      "rewardProgram": "Other",
+      "rewardProgram": "Wyndham Rewards",
       "affiliateUrl": null,
       "colorHex": "004B8D",
       "benefits": [
