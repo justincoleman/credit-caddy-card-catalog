@@ -4,6 +4,11 @@ Every data change to `cards.json` or `rotating-categories.json` gets an entry he
 
 Dates are the catalog `version` tag (`YYYY.MM.DD`). Same-day follow-ups share a heading.
 
+## 2026.11.29
+
+- JetBlue Plus and JetBlue Business: the points program is now JetBlue TrueBlue (it was listed as "Other"), so the app values these points as TrueBlue points and not at the default one cent.
+- Wyndham Rewards Earner Plus: the points program is now Wyndham Rewards (it was listed as "Other"), for the same reason.
+
 ## 2026.10.23
 
 - Amex Platinum and Business Platinum: Amex renamed the $600 hotel credit the Lodging Credit and added prepaid Airbnb Luxe stays (2+ nights) booked through Amex Travel. Starting January 1, 2027, Fine Hotels + Resorts bookings also need at least two nights to get the credit. Amounts and the January to June / July to December split are unchanged. The credit keeps its name in the app so existing usage carries over.
