@@ -55,12 +55,14 @@ log "Log file:    ${LOG_FILE}"
 if [[ ! -f "${SECRETS_FILE}" ]]; then
   log "ERROR: secrets file not found at ${SECRETS_FILE}"
   log "Create it with: mkdir -p ~/.config/credit-caddy && echo 'FIRECRAWL_API_KEY=fc-...' > ${SECRETS_FILE} && chmod 600 ${SECRETS_FILE}"
+  report_failure "Secrets file not found at ${SECRETS_FILE}. See local/README.md, Setup."
   exit 1
 fi
 # shellcheck disable=SC1090
 set -a; source "${SECRETS_FILE}"; set +a
 if [[ -z "${FIRECRAWL_API_KEY:-}" ]]; then
   log "ERROR: FIRECRAWL_API_KEY not set after sourcing ${SECRETS_FILE}"
+  report_failure "FIRECRAWL_API_KEY is not set in ${SECRETS_FILE}."
   exit 1
 fi
 # Mode-check the secrets file — should be 600 (owner read/write only).
@@ -79,12 +81,14 @@ done
 if [[ ${#MISSING[@]} -gt 0 ]]; then
   log "ERROR: missing required commands on PATH: ${MISSING[*]}"
   log "Install via Homebrew: brew install ${MISSING[*]}"
+  report_failure "Missing commands on PATH: ${MISSING[*]}. Install them, then re-run local/install.sh."
   exit 1
 fi
 
 # Pre-flight: gh auth
 if ! gh auth status >/dev/null 2>&1; then
   log "ERROR: gh CLI not authenticated. Run: gh auth login"
+  report_failure "gh is not authenticated. Run: gh auth login"
   exit 1
 fi
 

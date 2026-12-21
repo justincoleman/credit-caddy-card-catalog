@@ -516,7 +516,7 @@ If `cards.json` differs from `origin/main` after validation:
 ```bash
 DATE=$(date -u +%Y-%m-%d)
 git checkout -b refresh/$DATE
-git add cards.json
+git add cards.json CHANGELOG.md
 git commit -m "chore: monthly catalog refresh $DATE"
 git push origin refresh/$DATE
 gh pr create \
