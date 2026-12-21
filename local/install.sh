@@ -10,6 +10,25 @@ REPO_DIR="${HOME}/credit-caddy-card-catalog"
 LOCAL_DIR="${REPO_DIR}/local"
 LABELS=("com.creditcaddy.catalog-agent" "com.creditcaddy.news-watcher")
 
+# launchd doesn't read shell startup files, so bake in the folders where this
+# Mac keeps each tool (claude is often in ~/.local/bin, node under ~/.nvm).
+# Re-run this script after moving or upgrading any of them.
+RUN_PATH=""
+MISSING=()
+for CMD in claude git gh jq node npm curl python3; do
+  if CMD_PATH=$(whence -p "${CMD}"); then
+    CMD_DIR="${CMD_PATH:h}"
+    [[ ":${RUN_PATH}:" == *":${CMD_DIR}:"* ]] || RUN_PATH="${RUN_PATH:+${RUN_PATH}:}${CMD_DIR}"
+  else
+    MISSING+=("${CMD}")
+  fi
+done
+if [[ ${#MISSING[@]} -gt 0 ]]; then
+  echo "ERROR: not found on PATH: ${MISSING[*]}. Install them, then re-run." >&2
+  exit 1
+fi
+RUN_PATH="${RUN_PATH}:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+
 mkdir -p "${HOME}/Library/LaunchAgents"
 mkdir -p "${HOME}/Library/Logs/credit-caddy-agent"
 
@@ -25,8 +44,8 @@ for LABEL in "${LABELS[@]}"; do
     exit 1
   fi
 
-  # Render template → plist with the user's $HOME path baked in
-  sed "s|__HOME__|${HOME}|g" "${PLIST_TEMPLATE}" > "${PLIST_TARGET}"
+  # Render template → plist with the user's $HOME and tool folders baked in
+  sed -e "s|__HOME__|${HOME}|g" -e "s|__PATH__|${RUN_PATH}|g" "${PLIST_TEMPLATE}" > "${PLIST_TARGET}"
   echo "Wrote ${PLIST_TARGET}"
 
   # Load (or reload) the job

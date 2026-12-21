@@ -86,7 +86,7 @@ If FireCrawl fails or no cards changed, the agent should print "no changes" and 
 
 ## Cost
 
-Each run uses your Anthropic API quota via Claude Code (Sonnet 4.6). The wrapper caps each run at **\$5** via `--max-budget-usd`. Full-catalog runs inspect more issuer pages than the earlier narrower setup, so review the first few full runs and adjust the cap if the agent exits early before completing useful coverage.
+Each run uses your Anthropic API quota via Claude Code. The wrapper caps each run at **\$15** via `--max-budget-usd`; set `CATALOG_AGENT_BUDGET_USD` (and `CATALOG_AGENT_MODEL`) in `secrets.env` to change it. Full-catalog runs inspect more issuer pages than the earlier narrower setup, so review the first few full runs and adjust the cap if the agent exits early before completing useful coverage.
 
 FireCrawl usage depends on how many issuer pages changed or need re-checking. The prompt caches fetches per run and should avoid repeated scrapes for the same URL.
 
@@ -103,7 +103,7 @@ No redeploy of the launchd job needed.
 ## Troubleshooting
 
 - **`launchctl list` shows the job, but it doesn't fire on the 1st** — check the Mac mini was awake at 08:00. launchd skips missed runs unless you set `StartCalendarInterval` differently. If the mini sleeps, fire on next wake or use `pmset` to keep awake.
-- **`claude` command not found from launchd** — launchd doesn't load your shell rc files. The plist sets `PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin`. If `claude` lives elsewhere on your machine, edit the plist's `EnvironmentVariables` block and add the path, then re-run `install.sh`.
+- **`claude` command not found from launchd** — launchd doesn't load your shell rc files. `install.sh` writes the folder of each required tool into the plist's `PATH`, so re-run it (from a terminal where `claude` and `node` work) after a tool moves or Node is upgraded.
 - **`gh auth status` fails inside the run** — the wrapper aborts early with a clear error. Run `gh auth login` once interactively to fix.
 - **"OAuth access token has expired" / "Invalid authentication credentials"** — the Claude login on the mini lapsed (this silently stopped the July, August and September 2026 runs). On the mini, run `claude setup-token`, sign in, and put the printed token in `~/.config/credit-caddy/secrets.env` as `CLAUDE_CODE_OAUTH_TOKEN=...`. The wrapper now checks the login before the long run and opens a "Monthly catalog agent failed" GitHub issue when a run fails.
 - **PR never opens but the log says the agent ran** — read the run log; the agent prints a final report explaining "no changes" or "manual review needed". This is by design when FireCrawl can't fetch real data.
