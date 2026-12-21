@@ -170,6 +170,14 @@ if [[ ! -f "${PROMPT_FILE}" ]]; then
   exit 1
 fi
 
+# Use the same long-lived Claude login as the monthly agent. Only that value is
+# passed on: the triage pass reads outside web pages and needs no other secret.
+SECRETS_FILE="${HOME}/.config/credit-caddy/secrets.env"
+if [[ -f "${SECRETS_FILE}" ]]; then
+  CLAUDE_TOKEN=$(source "${SECRETS_FILE}" >/dev/null 2>&1; print -r -- "${CLAUDE_CODE_OAUTH_TOKEN:-}")
+  [[ -z "${CLAUDE_TOKEN}" ]] || export CLAUDE_CODE_OAUTH_TOKEN="${CLAUDE_TOKEN}"
+fi
+
 log "Stage 2: invoking claude -p (model: claude-haiku-4-5, budget cap: \$1)"
 log "----- triage output begins -----"
 
