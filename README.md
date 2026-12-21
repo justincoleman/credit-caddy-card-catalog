@@ -30,6 +30,8 @@ The changelog above is the public record against these targets:
 
 Detection runs on three channels: a daily news watcher (`local/watch-news.sh`) that scans points-press RSS feeds (Doctor of Credit, Frequent Miler, TPG) for headlines matching catalog cards and files a `data-report` issue when it finds a concrete change; community reports via the issue template; and the monthly full audit as the floor for quiet changes that never make the news. A hotfix lands as a normal PR through the same validation gate, without waiting for the monthly run.
 
+The monthly agent and the news watcher both run on a Mac at home, so a weekly GitHub workflow (`freshness`) checks from outside that they are still landing. It reads `lastVerified` on every active card and opens the issue "Catalog is overdue for re-verification" when more than 10% of cards are over 45 days old, or any card is over 100 days old. It never edits catalog data, and it closes the issue itself once the catalog is current again.
+
 ## Agent scope
 
 The scheduled agent audits the full catalog. It derives the work queue from
@@ -45,6 +47,8 @@ sources, and opens a PR only when catalog data changes.
 | `schema.json` | JSON Schema used by the PR validation workflow |
 | `scripts/audit_card_catalog.py` | Local optimizer-readiness audit for source coverage, verification coverage, and earn-rate quality |
 | `.github/workflows/validate.yml` | Validates every PR: schema, sanity ranges, issuer-domain sources, link-rot |
+| `scripts/freshness.mjs` | Reports how long ago each card was last verified, and whether the catalog is overdue |
+| `.github/workflows/freshness.yml` | Weekly check that the monthly re-verification is still landing; opens one issue when it is not |
 
 ## Schema
 

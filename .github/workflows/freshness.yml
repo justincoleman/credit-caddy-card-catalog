@@ -1,0 +1,86 @@
+name: freshness
+
+# Weekly check that the monthly re-verification is still landing. The agent
+# that does the re-verifying runs on a Mac at home (see local/README.md); this
+# runs on GitHub so it still reports when that Mac is off. It never edits
+# catalog data: when cards are overdue it opens one issue, keeps that issue's
+# text current, and closes it once the catalog is current again.
+#
+# GitHub turns off scheduled workflows in a public repository after 60 days
+# with no repository activity. Cards go overdue 45 days after the last merged
+# re-verification, so the issue opens before that point; a merged refresh is
+# itself activity and restarts the 60 days.
+
+on:
+  schedule:
+    - cron: '0 14 * * 1' # Mondays, 14:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: freshness
+  cancel-in-progress: false
+
+jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE_TITLE: Catalog is overdue for re-verification
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # scripts/validate.mjs diffs against origin/main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: scripts/package-lock.json
+
+      - name: Install validator deps
+        working-directory: scripts
+        run: npm ci
+
+      # The same gate pull requests pass, re-run on main so a rule added later
+      # still gets applied to data that merged before it. The link check is
+      # skipped: issuer sites block GitHub's runners (see validate.mjs).
+      - name: Run validator
+        env:
+          SKIP_HTTP_CHECK: '1'
+        run: node scripts/validate.mjs
+
+      - name: Run optimizer-readiness audit
+        run: python3 scripts/audit_card_catalog.py
+
+      - name: Check freshness
+        id: check
+        run: |
+          node scripts/freshness.mjs | tee report.md
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open, update or close the issue
+        env:
+          OVERDUE: ${{ steps.check.outputs.overdue }}
+        run: |
+          existing=$(gh issue list --state open --search "in:title \"$ISSUE_TITLE\"" \
+            --json number,title --jq "[.[] | select(.title == \"$ISSUE_TITLE\")][0].number // empty")
+          if [ "$OVERDUE" = "true" ]; then
+            if [ -n "$existing" ]; then
+              gh issue edit "$existing" --body-file report.md
+              echo "Updated issue #$existing"
+            else
+              gh issue create --title "$ISSUE_TITLE" --body-file report.md \
+                --assignee "${{ github.repository_owner }}"
+            fi
+          elif [ -n "$existing" ]; then
+            gh issue close "$existing" --comment "The catalog is current again as of $(date -u +%Y-%m-%d)."
+          else
+            echo "Catalog is current; no open issue."
+          fi
