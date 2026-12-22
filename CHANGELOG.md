@@ -4,6 +4,19 @@ Every data change to `cards.json` or `rotating-categories.json` gets an entry he
 
 Dates are the catalog `version` tag (`YYYY.MM.DD`). Same-day follow-ups share a heading.
 
+## 2026.12.21
+
+- Chase IHG One Rewards Premier: annual fee is now $150 (was $99). Added the $25 quarterly Food and Beverage reward, the $100 airline statement credit (through 2027), Instacart $10/month and DoorDash non-restaurant $10/month (through 2027). The United TravelBank Cash credit is now $25 per half-year, and groceries earn 5X.
+- Chase IHG One Rewards Business: annual fee is now $200 (was $99). Added the quarterly Food and Beverage reward, $100 airline credit (through 2027), Expensify credit and Instacart credit.
+- Chase Aeroplan: dining and groceries now list the standard 2X (3X applies only through Dec 31, 2026); added 3X travel and 2X gas.
+- Chase Freedom Flex: no foreign transaction fees. Chase Ink Business Preferred: no foreign transaction fees, plus the 3X shipping, advertising, and internet/cable/phone category. Chase Ink Business Cash: added the 5% office supply and internet/cable/phone category.
+- Chase United Club Infinite: added the Renowned Hotels, rideshare, Avis/Budget, Instacart and JSX credits. Chase Southwest Premier Business: added 2X gas and restaurants. Chase Southwest Performance Business: added 2X transit.
+- Amex Delta SkyMiles Gold Business: added the $10/month rideshare credit and $150 Delta Stays credit. Amex Delta SkyMiles Platinum Business: added the Global Entry/TSA PreCheck credit. Amex Graphite Business Cash Unlimited: added the $2,400 One AP credit (after $250,000 spend). Amex Hilton Surpass: added 4X U.S. online retail.
+- Alaska Atmos Summit: added the $120 Global Entry/TSA PreCheck credit and 3X on foreign purchases. Citi AAdvantage Executive: added the $200 inKind dining credit. Citi AAdvantage Globe: added Turo, inflight, Splurge and Global Entry/TSA credits. US Bank Shield Visa: added 4% Travel Center earn and the $20 annual statement credit.
+- Discover it Secured: earn is 5% on rotating quarterly categories (was listed as 2% gas and restaurants). Barclays JetBlue Business: added 2X office supply stores. US Bank Altitude Go: the 4X dining cap is $2,000 a quarter.
+- Welcome offers added or refreshed for about 90 cards, including a lower Wells Fargo Active Cash offer ($100 after $500) and the limited-time Venture X Business offer (150,000 miles after $40,000 in 4 months).
+- Re-checked about 130 cards against issuer pages and updated their last-verified dates.
+
 ## 2026.11.29
 
 - JetBlue Plus and JetBlue Business: the points program is now JetBlue TrueBlue (it was listed as "Other"), so the app values these points as TrueBlue points and not at the default one cent.
