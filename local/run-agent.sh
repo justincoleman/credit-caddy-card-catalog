@@ -136,9 +136,11 @@ AGENT_BUDGET_USD="${CATALOG_AGENT_BUDGET_USD:-15}"
 # Pre-flight: Claude login. A 20-second check here beats finding out a month
 # later. For an unattended machine, run `claude setup-token` once and put the
 # result in secrets.env as CLAUDE_CODE_OAUTH_TOKEN (valid for a year).
+# The cap leaves room for Claude Code's own system prompt: at $0.05 a one-word
+# reply went over budget and the run stopped here with a valid login.
 set +e
 AUTH_CHECK=$(claude -p "Reply with the single word OK." --model "${AGENT_MODEL}" \
-  --max-budget-usd 0.05 --no-session-persistence --output-format text 2>&1)
+  --max-budget-usd 0.50 --no-session-persistence --output-format text 2>&1)
 AUTH_EXIT=$?
 set -e
 if [[ ${AUTH_EXIT} -ne 0 ]]; then
