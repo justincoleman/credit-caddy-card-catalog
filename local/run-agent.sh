@@ -183,7 +183,7 @@ if [[ -n "${PR_URL}" ]]; then
   # macOS Notification Center banner (visible if you're near the mini)
   osascript -e "display notification \"Review and merge: ${PR_URL}\" with title \"Credit Caddy: catalog PR ready\" sound name \"Glass\"" 2>/dev/null || true
 elif [[ "${EXIT}" -eq 0 ]]; then
-  log "No PR opened — agent reported no changes needed"
+  log "No PR opened. Read the agent's final report above: it may have found no changes, or stopped before reviewing every card."
   osascript -e "display notification \"No changes this month.\" with title \"Credit Caddy: catalog refresh\" sound name \"Pop\"" 2>/dev/null || true
 else
   log "Run failed — see log above"
