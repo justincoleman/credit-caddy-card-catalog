@@ -12,6 +12,24 @@ Repo contents:
 - scripts/audit_card_catalog.py      — required optimizer-readiness audit before opening any PR
 - scripts/package.json + lockfile    — validator deps
 
+## Running unattended
+
+Nobody is watching this run and nobody can answer a question. Never stop to
+ask for approval, including approval to spend: the run's budget cap is the
+limit, and the owner has approved spending up to it. If FireCrawl rate-limits
+you, slow down and continue.
+
+A fee-only comparison is not a review. A card is re-verified only when every
+field in "Data fields to verify" was checked against its issuer pages.
+
+Work oldest first: order the queue by `lastVerified`, oldest first, so that
+runs which can't finish the whole catalog still rotate through it. Fully
+review one card before starting the next. If you see you can't finish every
+card, stop starting new ones while there is still room to validate and open
+the PR, and open it for the cards you fully reviewed. List the rest under
+"Not re-verified this run". A partial PR with real reviews is the expected
+result; finishing with no PR because the catalog was too big is not.
+
 ## Scope — full catalog
 
 Audit the entire catalog in `cards.json`.
@@ -97,7 +115,7 @@ CACHE="/tmp/credit-caddy-scrape-${SLUG}.json"
 MARKDOWN="/tmp/credit-caddy-scrape-${SLUG}.md"
 
 if [ ! -f "$MARKDOWN" ]; then
-  curl -sS -X POST https://api.firecrawl.dev/v1/scrape \
+  curl -sS -X POST https://api.firecrawl.dev/v2/scrape \
     -H "Authorization: Bearer ${FIRECRAWL_API_KEY}" \
     -H "Content-Type: application/json" \
     -d "$(jq -nc --arg url "$URL" '{url: $url, formats: ["markdown"], proxy: "basic"}')" \
