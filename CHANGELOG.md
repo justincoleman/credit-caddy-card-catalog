@@ -6,7 +6,7 @@ Dates are the catalog `version` tag (`YYYY.MM.DD`). Same-day follow-ups share a 
 
 ## 2026.12.21
 
-- Chase IHG One Rewards Premier: annual fee is now $150 (was $99). Added the $25 quarterly Food and Beverage reward, the $100 airline statement credit (through 2027), Instacart $10/month and DoorDash non-restaurant $10/month (through 2027). The United TravelBank Cash credit is now $25 per half-year, and groceries earn 5X.
+- Chase IHG One Rewards Premier: annual fee is now $150 (was $99). Added the $25 quarterly Food and Beverage reward, the $100 airline statement credit (through 2027), Instacart $10/month and DoorDash non-restaurant $10/month (through 2027). Groceries earn 5X.
 - Chase IHG One Rewards Business: annual fee is now $200 (was $99). Added the quarterly Food and Beverage reward, $100 airline credit (through 2027), Expensify credit and Instacart credit.
 - Chase Aeroplan: dining and groceries now list the standard 2X (3X applies only through Dec 31, 2026); added 3X travel and 2X gas.
 - Chase Freedom Flex: no foreign transaction fees. Chase Ink Business Preferred: no foreign transaction fees, plus the 3X shipping, advertising, and internet/cable/phone category. Chase Ink Business Cash: added the 5% office supply and internet/cable/phone category.

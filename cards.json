@@ -6040,12 +6040,12 @@
         },
         {
           "name": "United TravelBank Cash",
-          "amount": 25,
-          "renewalPeriod": "Every 6 months",
+          "amount": 50,
+          "renewalPeriod": "Yearly",
           "periodBasis": "Calendar Year",
           "category": "Travel",
           "allowsPartialUse": true,
-          "notes": "$25 United TravelBank Cash deposit for Jan 1-Jun 30 and another $25 for Jul 1-Dec 31, after registering the card with MileagePlus.",
+          "notes": "Up to $50 in United TravelBank cash each calendar year after registering the card with MileagePlus.",
           "availableMonths": [],
           "notificationsEnabled": true,
           "guide": {
