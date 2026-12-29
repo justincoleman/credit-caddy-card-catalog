@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.21",
-  "lastUpdated": "2026-12-22T02:55:55Z",
+  "version": "2026.12.29",
+  "lastUpdated": "2026-12-29T18:58:35Z",
   "cards": [
     {
       "id": "american-express-platinum-card",
@@ -131,16 +131,27 @@
             ]
           },
           "merchantPatterns": [
-            "DISNEY",
             "HULU",
             "ESPN",
-            "PARAMOUNT",
             "PEACOCK",
             "YOUTUBE",
             "NYTIMES",
-            "NEW YORK TIMES",
             "WSJ",
-            "WALL STREET JOURNAL"
+            "WALL STREET JOURNAL",
+            "DISNEY PLUS",
+            "DISNEYPLUS",
+            "DISNEY+",
+            "ESPNPLUS",
+            "PARAMOUNT PLUS",
+            "PARAMOUNTPLUS",
+            "PARAMOUNT+",
+            "PEACOCKTV",
+            "YOUTUBEPREMIUM",
+            "YOUTUBETV",
+            "NYTIMESNYTIMES",
+            "THE NEW YORK TIMES",
+            "NEW YORK TIMES DIGITAL",
+            "NEW YORK TIMES 800"
           ],
           "setup": {
             "label": "Enroll in Amex app",
@@ -288,7 +299,8 @@
             ]
           },
           "merchantPatterns": [
-            "SAKS"
+            "SAKS",
+            "SAKSFIFTHAVENUE"
           ]
         },
         {
@@ -318,7 +330,18 @@
             "BAG FEE",
             "SEAT FEE",
             "AIRLINE FEE",
-            "INFLIGHT"
+            "BAGGAGE FEES",
+            "BAG FEES",
+            "SEAT FEES",
+            "AIRLINE FEES",
+            "INFLIGHT FOOD",
+            "INFLIGHT MEAL",
+            "INFLIGHT BEVERAGE",
+            "INFLIGHT MEALS",
+            "INFLIGHT BEVERAGES",
+            "UNITED INFLIGHT",
+            "DELTA INFLIGHT",
+            "AA INFLIGHT"
           ],
           "setup": {
             "label": "Pick your airline",
@@ -414,7 +437,8 @@
           "merchantPatterns": [
             "CLEAR *",
             "CLEARME",
-            "CLEAR ME"
+            "CLEAR ME",
+            "CLEAR MEMBERSHIP"
           ],
           "redemptionURL": "https://www.clearme.com",
           "redemptionLabel": "Join CLEAR+",
@@ -469,7 +493,8 @@
             ]
           },
           "merchantPatterns": [
-            "OURA"
+            "OURA",
+            "OURARING"
           ],
           "setup": {
             "label": "Enroll in Amex app",
@@ -506,7 +531,8 @@
             "GLOBAL ENTRY",
             "TSA PRECHECK",
             "US CUSTOMS",
-            "CBP"
+            "CBP",
+            "USCBP"
           ]
         }
       ],
@@ -744,7 +770,8 @@
             ]
           },
           "merchantPatterns": [
-            "DUNKIN"
+            "DUNKIN",
+            "DUNKINDONUTS"
           ],
           "setup": {
             "label": "Enroll in Amex app",
@@ -1897,7 +1924,8 @@
           "merchantPatterns": [
             "CLEAR *",
             "CLEARME",
-            "CLEAR ME"
+            "CLEAR ME",
+            "CLEAR MEMBERSHIP"
           ],
           "guide": {
             "whatItIs": "Up to $219 back each calendar year on a CLEAR+ membership.",
@@ -2218,7 +2246,18 @@
             "BAG FEE",
             "SEAT FEE",
             "AIRLINE FEE",
-            "INFLIGHT"
+            "BAGGAGE FEES",
+            "BAG FEES",
+            "SEAT FEES",
+            "AIRLINE FEES",
+            "INFLIGHT FOOD",
+            "INFLIGHT MEAL",
+            "INFLIGHT BEVERAGE",
+            "INFLIGHT MEALS",
+            "INFLIGHT BEVERAGES",
+            "UNITED INFLIGHT",
+            "DELTA INFLIGHT",
+            "AA INFLIGHT"
           ],
           "guide": {
             "whatItIs": "Up to $200 back each calendar year on incidental fees from the one airline you select.",
@@ -2250,7 +2289,8 @@
           "merchantPatterns": [
             "CLEAR *",
             "CLEARME",
-            "CLEAR ME"
+            "CLEAR ME",
+            "CLEAR MEMBERSHIP"
           ],
           "guide": {
             "whatItIs": "Up to $219 back each calendar year on a CLEAR+ membership.",
@@ -4822,7 +4862,8 @@
             "TSA PRECHECK",
             "NEXUS",
             "US CUSTOMS",
-            "CBP"
+            "CBP",
+            "USCBP"
           ],
           "guide": {
             "whatItIs": "A statement credit for a Global Entry or TSA PreCheck application fee, including NEXUS, up to $120, once every four years.",
@@ -4977,7 +5018,8 @@
             "GLOBAL ENTRY",
             "TSA PRECHECK",
             "US CUSTOMS",
-            "CBP"
+            "CBP",
+            "USCBP"
           ],
           "guide": {
             "whatItIs": "A statement credit for a Global Entry or TSA PreCheck application fee, up to $120, once every four years.",
@@ -5171,7 +5213,8 @@
             "GLOBAL ENTRY",
             "TSA PRECHECK",
             "US CUSTOMS",
-            "CBP"
+            "CBP",
+            "USCBP"
           ],
           "guide": {
             "whatItIs": "A statement credit for a Global Entry or TSA PreCheck application fee, up to $120, once every four years.",
@@ -5582,7 +5625,8 @@
           "availableMonths": [],
           "notificationsEnabled": true,
           "merchantPatterns": [
-            "PELOTON"
+            "PELOTON",
+            "ONEPELOTON"
           ],
           "guide": {
             "whatItIs": "Up to $10 a month toward a Peloton membership, through December 31, 2027.",
@@ -5903,7 +5947,8 @@
             "GLOBAL ENTRY",
             "TSA PRECHECK",
             "US CUSTOMS",
-            "CBP"
+            "CBP",
+            "USCBP"
           ],
           "guide": {
             "whatItIs": "A statement credit for a Global Entry or TSA PreCheck application fee, up to $120, once every four years.",
@@ -7758,7 +7803,8 @@
             "GLOBAL ENTRY",
             "TSA PRECHECK",
             "US CUSTOMS",
-            "CBP"
+            "CBP",
+            "USCBP"
           ],
           "guide": {
             "whatItIs": "A statement credit for a Global Entry or TSA PreCheck application fee, up to $120, once every four years.",
@@ -8447,7 +8493,21 @@
             "LUFTHANSA",
             "AIR FRANCE",
             "KLM",
-            "EASYJET"
+            "EASYJET",
+            "DELTA AIRLINES",
+            "UNITED AIRLINES",
+            "SOUTHWEST AIRLINES",
+            "ALASKA AIRLINES",
+            "SPIRIT AIRLINES",
+            "FRONTIER AIRLINES",
+            "HAWAIIAN AIRLINES",
+            "DELTA AIRL",
+            "UNITED AIRL",
+            "SOUTHWEST AIRL",
+            "ALASKA AIRL",
+            "SPIRIT AIRL",
+            "FRONTIER AIRL",
+            "HAWAIIAN AIRL"
           ],
           "guide": {
             "whatItIs": "A $50 statement credit each year on an airline purchase of $50 or more.",
@@ -10257,7 +10317,8 @@
             "TSA PRECHECK",
             "NEXUS",
             "US CUSTOMS",
-            "CBP"
+            "CBP",
+            "USCBP"
           ],
           "guide": {
             "whatItIs": "A statement credit for a Global Entry, TSA PreCheck or NEXUS application fee, up to $120, once every four years.",
