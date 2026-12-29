@@ -71,7 +71,7 @@ See [`schema.json`](schema.json) for the authoritative spec. Summary:
       "rewardProgram": "American Express Membership Rewards",
       "affiliateUrl": null,
       "colorHex": "BFC0C0",
-      "benefits": [ /* ... each may carry an optional editorial "guide" and optional "merchantPatterns" (statement-matching substrings) ... */ ],
+      "benefits": [ /* ... each may carry an optional editorial "guide" and optional "merchantPatterns" (statement-matching words) ... */ ],
       "cardGuide": {                     // optional, curated editorial (not agent-maintained)
         "overview": "How to think about this card…",
         "sections": [ { "title": "Is the fee worth it?", "points": ["…"] } ]
@@ -91,7 +91,7 @@ See [`schema.json`](schema.json) for the authoritative spec. Summary:
 
 **Editorial content.** `benefits[].guide` (whatItIs / howItWorks / maximizingTips) and the card-level `cardGuide` are curated by hand from research — they answer "how do I get the most out of this card?" The monthly issuer-verification agent **preserves them verbatim and never authors or overwrites them**; it only verifies factual fields (fees, rates, benefit existence, signup bonus) against issuer sources. They're exempt from the issuer-only citation rule. Every active benefit with a dollar amount should have a guide: the app shows its first `howItWorks` step as the Tracker's "How to use it" line, so that step names where to go and what to pay with. The validator fails a PR on filler guide text or a first step under 30 characters, and warns when a dollar benefit has no guide.
 
-**Merchant patterns.** `benefits[].merchantPatterns` — uppercased statement-merchant substrings (e.g. `"SAKS"`, `"UBER EATS"`, `"BAGGAGE FEE"`) that let the app match statement transactions to benefits for the screenshot/statement import feature. Validated against real statements rather than issuer pages, so like editorial content the agent preserves them verbatim; changes come from curators (with a "manual review" flag when a benefit's merchant clearly changed).
+**Merchant patterns.** `benefits[].merchantPatterns` — uppercased statement-merchant words (e.g. `"SAKS"`, `"UBER EATS"`, `"BAGGAGE FEE"`) that let the app match statement transactions to benefits for the screenshot/statement import feature. From app version 2027.1 a pattern matches whole words only, so list run-together, plural and longer spellings separately (`"DISNEY PLUS"` and `"DISNEYPLUS"`, `"UNITED AIR"` and `"UNITED AIRLINES"`). Older versions match any substring, so a pattern must also be safe inside a longer word. Validated against real statements rather than issuer pages, so like editorial content the agent preserves them verbatim; changes come from curators (with a "manual review" flag when a benefit's merchant clearly changed).
 
 ## Source of truth rules
 

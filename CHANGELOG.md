@@ -4,6 +4,12 @@ Every data change to `cards.json` or `rotating-categories.json` gets an entry he
 
 Dates are the catalog `version` tag (`YYYY.MM.DD`). Same-day follow-ups share a heading.
 
+## 2026.12.29
+
+- Statement import, Amex Platinum Digital Entertainment Credit: Disney, Paramount and New York Times charges now need the subscription's name, so Disneyland, the Disney Store or a Times Square hotel no longer count as a use of the credit.
+- Statement import, Amex Platinum and Business Platinum Airline Fee Credit: "inflight" now counts only with an airline's name, food, a meal or a beverage, so in-flight Wi-Fi from another company is not picked up.
+- Statement import: added run-together and full spellings (such as YOUTUBEPREMIUM, OURARING and UNITED AIRLINES) for streaming, airline, Saks, Oura, Dunkin', CLEAR, Peloton and Global Entry charges. App versions from 2027.1 match whole words and need them. Credit amounts and terms are unchanged.
+
 ## 2026.12.21
 
 - Chase IHG One Rewards Premier: annual fee is now $150 (was $99). Added the $25 quarterly Food and Beverage reward, the $100 airline statement credit (through 2027), Instacart $10/month and DoorDash non-restaurant $10/month (through 2027). Groceries earn 5X.
