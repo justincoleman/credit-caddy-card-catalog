@@ -4,6 +4,17 @@ Every data change to `cards.json` or `rotating-categories.json` gets an entry he
 
 Dates are the catalog `version` tag (`YYYY.MM.DD`). Same-day follow-ups share a heading.
 
+## 2027.01.01
+
+- Southwest Rapid Rewards Premier and Priority: no foreign transaction fees now shown; added the $10 monthly DoorDash (non-restaurant) and Instacart credits and the Lyft bonus earn (3X Premier, 5X Priority, through 2027).
+- Southwest Rapid Rewards Premier Business and Performance Business, United Explorer, United Club Infinite, Amazon Prime Visa: now marked no foreign transaction fees.
+- Citi Custom Cash: marked discontinued (Citi stopped accepting new applications May 28, 2026); existing cardmembers are unaffected.
+- Citi / AAdvantage Executive: hotel and rental car earn is now 12X on AAdvantage Hotels and Cars bookings (was 10X via Citi Travel).
+- Wyndham Rewards Earner Plus: added 4X on travel and the current welcome offer (45,000 points after $1,000, plus 55,000 more after $500 at Wyndham hotels).
+- Capital One Savor: added the $200 welcome bonus after $500 in 3 months.
+- Chase Sapphire Reserve: Apple TV and Apple Music value updated to $324.
+- Re-verified against issuer pages with no other changes (internal freshness update): Amex Blue Cash Everyday and Preferred, Blue Business Cash and Plus, Gold, Bonvoy Bevy/Business, Hilton Honors card and Business, Graphite, Delta Blue/Gold/Platinum/Reserve Business; Apple Card; most Bank of America, Capital One, Chase, Citi Costco/Double Cash, Discover and Alaska cards.
+
 ## 2026.12.29
 
 - Statement import, Amex Platinum Digital Entertainment Credit: Disney, Paramount and New York Times charges now need the subscription's name, so Disneyland, the Disney Store or a Times Square hotel no longer count as a use of the credit.

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.29",
-  "lastUpdated": "2026-12-29T18:58:35Z",
+  "version": "2027.01.01",
+  "lastUpdated": "2027-01-01T13:15:36Z",
   "cards": [
     {
       "id": "american-express-platinum-card",
@@ -829,7 +829,7 @@
         "benefits.resy-credit": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
         "signupBonus": "https://www.americanexpress.com/us/credit-cards/card/gold-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:15:36Z",
       "signupBonus": {
         "amount": 100000,
         "kind": "points",
@@ -1165,7 +1165,7 @@
         "benefits.disney-streaming-credit": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
         "benefits.equinox-credit": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:06:46Z",
       "signupBonus": {
         "amount": 300,
         "kind": "cash",
@@ -1271,7 +1271,7 @@
         "benefits.home-chef-credit": "https://global.americanexpress.com/card-benefits/terms/blue-cash-everyday",
         "signupBonus": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:06:46Z",
       "signupBonus": {
         "amount": 200,
         "kind": "cash",
@@ -1403,7 +1403,7 @@
         "benefits.rideshare-credit": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
         "benefits.delta-stays-credit": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:07:05Z"
     },
     {
       "id": "american-express-delta-skymiles-platinum",
@@ -1556,7 +1556,7 @@
         "benefits.rideshare-credit": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
         "benefits.takeoff-15-benefit": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:07:05Z"
     },
     {
       "id": "american-express-delta-skymiles-reserve",
@@ -2679,7 +2679,7 @@
       "affiliateUrl": null,
       "colorHex": null,
       "benefits": [],
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:15:36Z",
       "sources": {
         "annualFee": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
         "noForeignTransactionFees": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
@@ -2763,7 +2763,7 @@
           }
         }
       ],
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:07:43Z",
       "sources": {
         "annualFee": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
         "noForeignTransactionFees": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
@@ -2817,7 +2817,7 @@
       "affiliateUrl": null,
       "colorHex": null,
       "benefits": [],
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:07:05Z",
       "sources": {
         "annualFee": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/",
         "noForeignTransactionFees": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/",
@@ -2915,7 +2915,7 @@
       "affiliateUrl": null,
       "colorHex": null,
       "benefits": [],
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:06:46Z",
       "sources": {
         "annualFee": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/blue-business-cash-card/",
         "noForeignTransactionFees": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/blue-business-cash-card/",
@@ -2943,7 +2943,7 @@
       "affiliateUrl": null,
       "colorHex": null,
       "benefits": [],
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:06:46Z",
       "sources": {
         "annualFee": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
         "noForeignTransactionFees": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
@@ -3062,7 +3062,7 @@
           "redemptionKind": "portal"
         }
       ],
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:15:36Z",
       "sources": {
         "annualFee": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/delta-skymiles-reserve/42732/",
         "noForeignTransactionFees": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/delta-skymiles-reserve/42732/",
@@ -3373,7 +3373,7 @@
           }
         }
       ],
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:07:43Z",
       "sources": {
         "annualFee": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
         "noForeignTransactionFees": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
@@ -3449,7 +3449,7 @@
           }
         }
       ],
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:15:36Z",
       "sources": {
         "annualFee": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/30215/",
         "noForeignTransactionFees": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/30215/",
@@ -3523,7 +3523,7 @@
           "notificationsEnabled": false
         }
       ],
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:15:36Z",
       "sources": {
         "annualFee": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/65147/",
         "noForeignTransactionFees": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/65147/",
@@ -3931,6 +3931,16 @@
           "multiplier": 4,
           "cap": null,
           "notes": null
+        },
+        {
+          "category": "travel",
+          "multiplier": 4,
+          "cap": null,
+          "notes": "Eligible travel purchases (Vacation Club, travel, dining and grocery purchases earn 4X; excludes Target and Walmart for groceries)",
+          "isConditional": false,
+          "appliesToCategories": [
+            "travel"
+          ]
         }
       ],
       "baseEarnRate": 1,
@@ -3985,9 +3995,18 @@
         "earnRates.dining": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/",
         "earnRates.groceries": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/",
         "benefits.anniversary-bonus-15k-points": "https://www.wyndhamrewardscreditcard.com/",
-        "benefits.meal-delivery-credit": "https://www.wyndhamrewardscreditcard.com/earner-plus-card/"
+        "benefits.meal-delivery-credit": "https://www.wyndhamrewardscreditcard.com/earner-plus-card/",
+        "earnRates.travel": "https://www.wyndhamrewardscreditcard.com/earner-plus-card/",
+        "signupBonus": "https://www.wyndhamrewardscreditcard.com/earner-plus-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2026-12-22T02:55:55Z",
+      "signupBonus": {
+        "amount": 45000,
+        "kind": "points",
+        "minSpend": 1000,
+        "withinMonths": 3,
+        "notes": "45,000 bonus points after $1,000 in purchases in the first 90 days, plus 55,000 more after $500 at Hotels by Wyndham in the first 180 days (up to 100,000)"
+      }
     },
     {
       "id": "chase-freedom-flex",
@@ -4065,7 +4084,7 @@
         "earnRates.other": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
         "signupBonus": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:09:58Z",
       "signupBonus": {
         "amount": 200,
         "kind": "cash",
@@ -4127,7 +4146,7 @@
         "earnRates.travel": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
         "signupBonus": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:08Z",
       "signupBonus": {
         "amount": 200,
         "kind": "cash",
@@ -4169,7 +4188,7 @@
         "earnRates.travel": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
         "signupBonus": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:08Z",
       "signupBonus": {
         "amount": 100000,
         "kind": "points",
@@ -4212,7 +4231,7 @@
         "earnRates.gas": "https://creditcards.chase.com/business-credit-cards/ink/cash",
         "signupBonus": "https://creditcards.chase.com/business-credit-cards/ink/cash"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:08Z",
       "signupBonus": {
         "amount": 750,
         "kind": "cash",
@@ -4240,7 +4259,7 @@
         "rewardProgram": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
         "signupBonus": "https://creditcards.chase.com/business-credit-cards/ink/unlimited"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:59Z",
       "signupBonus": {
         "amount": 750,
         "kind": "cash",
@@ -4254,7 +4273,7 @@
       "cardName": "United Explorer",
       "issuer": "Chase",
       "annualFee": 150,
-      "noForeignTransactionFees": false,
+      "noForeignTransactionFees": true,
       "earnRates": [
         {
           "category": "airfare",
@@ -4495,7 +4514,7 @@
         "signupBonus": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
         "benefits.united-club-passes": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:11:21Z",
       "signupBonus": {
         "amount": 70000,
         "kind": "points",
@@ -4509,7 +4528,7 @@
       "cardName": "United Club Infinite",
       "issuer": "Chase",
       "annualFee": 695,
-      "noForeignTransactionFees": false,
+      "noForeignTransactionFees": true,
       "earnRates": [
         {
           "category": "airfare",
@@ -4656,7 +4675,7 @@
         "benefits.jsx-credit": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
         "benefits.united-club-membership": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:11:21Z",
       "signupBonus": {
         "amount": 90000,
         "kind": "points",
@@ -4670,7 +4689,7 @@
       "cardName": "Amazon Prime Visa",
       "issuer": "Chase",
       "annualFee": 0,
-      "noForeignTransactionFees": false,
+      "noForeignTransactionFees": true,
       "earnRates": [
         {
           "category": "onlineShopping",
@@ -4756,7 +4775,7 @@
         "earnRates.transit": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
         "earnRates.drugstores": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:09:58Z"
     },
     {
       "id": "chase-aeroplan",
@@ -4897,7 +4916,7 @@
         "earnRates.travel": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
         "earnRates.gas": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:09:58Z",
       "signupBonus": {
         "amount": 60000,
         "kind": "points",
@@ -5047,7 +5066,7 @@
         "signupBonus": "https://www.capitalone.com/credit-cards/venture-x/",
         "benefits.global-entry-tsa-precheck-credit": "https://www.capitalone.com/credit-cards/venture-x/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:09:39Z",
       "signupBonus": {
         "amount": 75000,
         "kind": "points",
@@ -5118,7 +5137,7 @@
         "signupBonus": "https://www.capitalone.com/credit-cards/venture/",
         "benefits.global-entry-tsa-precheck-credit": "https://www.capitalone.com/credit-cards/venture/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:08:42Z",
       "signupBonus": {
         "amount": 75000,
         "kind": "points",
@@ -5254,7 +5273,7 @@
         "benefits.anniversary-bonus-10k-miles": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
         "benefits.travel-credit": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:09:39Z",
       "signupBonus": {
         "amount": 150000,
         "kind": "points",
@@ -5397,9 +5416,17 @@
         "earnRates.travel": "https://www.capitalone.com/credit-cards/savor/",
         "earnRates.dining": "https://www.capitalone.com/credit-cards/savor/",
         "earnRates.groceries": "https://www.capitalone.com/credit-cards/savor/",
-        "earnRates.streaming": "https://www.capitalone.com/credit-cards/savor/"
+        "earnRates.streaming": "https://www.capitalone.com/credit-cards/savor/",
+        "signupBonus": "https://www.capitalone.com/credit-cards/savor/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:08:42Z",
+      "signupBonus": {
+        "amount": 200,
+        "kind": "cash",
+        "minSpend": 500,
+        "withinMonths": 3,
+        "notes": "$200 cash bonus after $500 in purchases within the first 3 months"
+      }
     },
     {
       "id": "chase-sapphire-preferred",
@@ -5511,7 +5538,7 @@
         "signupBonus": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
         "earnRates.gas": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:59Z",
       "signupBonus": {
         "amount": 75000,
         "kind": "points",
@@ -5909,7 +5936,7 @@
         },
         {
           "name": "Apple TV+ & Apple Music",
-          "amount": 288,
+          "amount": 324,
           "renewalPeriod": "Yearly",
           "periodBasis": "Calendar Year",
           "category": "Entertainment",
@@ -5993,7 +6020,7 @@
         "benefits.global-entry-tsa-precheck-credit": "https://creditcards.chase.com/rewards-credit-cards/chase-sapphire-reserve",
         "signupBonus": "https://creditcards.chase.com/rewards-credit-cards/chase-sapphire-reserve"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:59Z",
       "signupBonus": {
         "amount": 100000,
         "kind": "points",
@@ -6222,7 +6249,7 @@
         "benefits.doordash-non-restaurant-promo": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
         "benefits.free-night-up-to-40k": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:08Z",
       "signupBonus": {
         "amount": 140000,
         "kind": "points",
@@ -6340,7 +6367,7 @@
         "benefits.airline-credit-limited-time": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
         "benefits.free-night-award-up-to-35k": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:10:59Z"
     },
     {
       "id": "chase-ritz-carlton",
@@ -6509,7 +6536,7 @@
       "cardName": "Southwest Rapid Rewards Premier",
       "issuer": "Chase",
       "annualFee": 149,
-      "noForeignTransactionFees": false,
+      "noForeignTransactionFees": true,
       "earnRates": [
         {
           "category": "airfare",
@@ -6543,6 +6570,21 @@
           "multiplier": 2,
           "cap": 8000,
           "notes": "Grocery stores and restaurants on the first $8,000 in combined purchases per account anniversary year, then 1x"
+        },
+        {
+          "category": "transit",
+          "multiplier": 3,
+          "cap": null,
+          "notes": "3X Rapid Rewards points on qualifying Lyft rides and subscriptions in the Lyft app, through 12/31/2027.",
+          "isConditional": true,
+          "conditions": [
+            {
+              "type": "merchant",
+              "label": "Lyft app purchases",
+              "merchant": "Lyft",
+              "details": "Qualifying Lyft rideshare, bike/scooter and subscription purchases made in the Lyft app through 12/31/2027"
+            }
+          ]
         }
       ],
       "baseEarnRate": 1,
@@ -6594,6 +6636,28 @@
               "Earning the pass early in a year makes it good for the rest of that year and all of the next."
             ]
           }
+        },
+        {
+          "name": "DoorDash Non-Restaurant Credit",
+          "amount": 10,
+          "renewalPeriod": "Monthly",
+          "periodBasis": "Calendar Year",
+          "category": "Shopping",
+          "allowsPartialUse": true,
+          "notes": "$10 off one qualifying non-restaurant DoorDash order each month with DashPass (activated 9/1/2026–12/31/2027); quarterly if DashPass was activated earlier. Unused value is forfeited.",
+          "availableMonths": [],
+          "notificationsEnabled": true
+        },
+        {
+          "name": "Instacart Credit",
+          "amount": 10,
+          "renewalPeriod": "Monthly",
+          "periodBasis": "Calendar Year",
+          "category": "Shopping",
+          "allowsPartialUse": true,
+          "notes": "$10 credit each month on one Instacart order of $10 or more, after activating the complimentary Chase Instacart+ membership (5/1/2025–12/31/2027).",
+          "availableMonths": [],
+          "notificationsEnabled": true
         }
       ],
       "sources": {
@@ -6605,7 +6669,10 @@
         "earnRates.groceries": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
         "earnRates.dining": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
         "signupBonus": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
-        "benefits.anniversary-bonus-6k-points": "https://creditcards.chase.com/travel-credit-cards/southwest/premier"
+        "benefits.anniversary-bonus-6k-points": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+        "earnRates.transit": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+        "benefits.doordash-non-restaurant-credit": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+        "benefits.instacart-credit": "https://creditcards.chase.com/travel-credit-cards/southwest/premier"
       },
       "lastVerified": "2026-05-03T00:00:00Z",
       "signupBonus": {
@@ -6621,7 +6688,7 @@
       "cardName": "Southwest Rapid Rewards Priority",
       "issuer": "Chase",
       "annualFee": 229,
-      "noForeignTransactionFees": false,
+      "noForeignTransactionFees": true,
       "earnRates": [
         {
           "category": "airfare",
@@ -6655,6 +6722,21 @@
           "multiplier": 2,
           "cap": null,
           "notes": "Dining at restaurants"
+        },
+        {
+          "category": "transit",
+          "multiplier": 5,
+          "cap": null,
+          "notes": "5X Rapid Rewards points on qualifying Lyft rides and subscriptions in the Lyft app, through 12/31/2027.",
+          "isConditional": true,
+          "conditions": [
+            {
+              "type": "merchant",
+              "label": "Lyft app purchases",
+              "merchant": "Lyft",
+              "details": "Qualifying Lyft rideshare, bike/scooter and subscription purchases made in the Lyft app through 12/31/2027"
+            }
+          ]
         }
       ],
       "baseEarnRate": 1,
@@ -6732,6 +6814,28 @@
               "Earning the pass early in a year makes it good for the rest of that year and all of the next."
             ]
           }
+        },
+        {
+          "name": "DoorDash Non-Restaurant Credit",
+          "amount": 10,
+          "renewalPeriod": "Monthly",
+          "periodBasis": "Calendar Year",
+          "category": "Shopping",
+          "allowsPartialUse": true,
+          "notes": "$10 off one qualifying non-restaurant DoorDash order each month with DashPass (activated 9/1/2026–12/31/2027); quarterly if DashPass was activated earlier. Unused value is forfeited.",
+          "availableMonths": [],
+          "notificationsEnabled": true
+        },
+        {
+          "name": "Instacart Credit",
+          "amount": 10,
+          "renewalPeriod": "Monthly",
+          "periodBasis": "Calendar Year",
+          "category": "Shopping",
+          "allowsPartialUse": true,
+          "notes": "$10 credit each month on one Instacart order of $10 or more, after activating the complimentary Chase Instacart+ membership (5/1/2025–12/31/2027).",
+          "availableMonths": [],
+          "notificationsEnabled": true
         }
       ],
       "sources": {
@@ -6748,7 +6852,10 @@
         "benefits.southwest-travel-credit": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
         "benefits.upgraded-boardings": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
         "signupBonus": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
-        "benefits.anniversary-bonus-7-5k-points": "https://creditcards.chase.com/travel-credit-cards/southwest/priority"
+        "benefits.anniversary-bonus-7-5k-points": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+        "earnRates.transit": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+        "benefits.doordash-non-restaurant-credit": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+        "benefits.instacart-credit": "https://creditcards.chase.com/travel-credit-cards/southwest/priority"
       },
       "lastVerified": "2026-05-03T00:00:00Z",
       "signupBonus": {
@@ -6876,7 +6983,7 @@
         "benefits.bonus-free-night-15k-spend": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
         "benefits.qualifying-night-credits": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:11:21Z",
       "signupBonus": {
         "amount": 30000,
         "kind": "points",
@@ -6890,7 +6997,7 @@
       "cardName": "Southwest Rapid Rewards Premier Business",
       "issuer": "Chase",
       "annualFee": 149,
-      "noForeignTransactionFees": false,
+      "noForeignTransactionFees": true,
       "earnRates": [
         {
           "category": "airfare",
@@ -6993,7 +7100,7 @@
         "earnRates.dining": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
         "benefits.anniversary-bonus-6k-points": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:11:21Z",
       "signupBonus": {
         "amount": 60000,
         "kind": "points",
@@ -7007,7 +7114,7 @@
       "cardName": "Southwest Rapid Rewards Performance Business",
       "issuer": "Chase",
       "annualFee": 299,
-      "noForeignTransactionFees": false,
+      "noForeignTransactionFees": true,
       "earnRates": [
         {
           "category": "airfare",
@@ -7166,7 +7273,7 @@
           "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
           "https://creditcards.chase.com/business-credit-cards/"
         ],
-        "noForeignTransactionFees": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+        "noForeignTransactionFees": "https://creditcards.chase.com/southwest/performance-business-credit-card",
         "baseEarnRate": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
         "rewardProgram": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
         "earnRates.airfare": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
@@ -7182,7 +7289,7 @@
         "benefits.upgraded-boardings": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
         "benefits.in-flight-wi-fi-credits": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:11:21Z",
       "signupBonus": {
         "amount": 80000,
         "kind": "points",
@@ -7200,16 +7307,16 @@
       "earnRates": [
         {
           "category": "hotels",
-          "multiplier": 10,
+          "multiplier": 12,
           "cap": null,
-          "notes": "Hotels and rental cars booked through Citi Travel",
+          "notes": "Eligible AAdvantage Hotels and AAdvantage Cars bookings",
           "isConditional": true,
           "conditions": [
             {
               "type": "travelPortal",
-              "label": "Citi Travel required",
-              "provider": "Citi Travel",
-              "details": "Hotels and rental cars booked through Citi Travel"
+              "label": "AAdvantage Hotels/Cars required",
+              "provider": "AAdvantage Hotels and AAdvantage Cars",
+              "details": "Eligible AAdvantage Hotels and AAdvantage Cars bookings"
             }
           ]
         },
@@ -7862,7 +7969,7 @@
         "rewardProgram": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
         "signupBonus": "https://www.citi.com/credit-cards/citi-double-cash-credit-card"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:13:20Z",
       "signupBonus": {
         "amount": 200,
         "kind": "cash",
@@ -7924,16 +8031,10 @@
         "rewardProgram": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card/",
         "earnRates.travel": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card/",
         "earnRates.other": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card/",
-        "signupBonus": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card/"
+        "discontinued": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card/"
       },
       "lastVerified": "2026-05-03T00:00:00Z",
-      "signupBonus": {
-        "amount": 20000,
-        "kind": "points",
-        "minSpend": 1500,
-        "withinMonths": 6,
-        "notes": "20,000 ThankYou Points after $1,500 in 6 months"
-      }
+      "discontinued": true
     },
     {
       "id": "bofa-premium-rewards",
@@ -8023,7 +8124,7 @@
         "benefits.airline-incidental-credit": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
         "benefits.global-entry-tsa-precheck-credit": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:08:01Z",
       "signupBonus": {
         "amount": 60000,
         "kind": "points",
@@ -8153,7 +8254,7 @@
         "benefits.lifestyle-credit": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/",
         "benefits.priority-pass-lounge-access": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:08:01Z",
       "signupBonus": {
         "amount": 75000,
         "kind": "points",
@@ -8181,7 +8282,7 @@
         "rewardProgram": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
         "signupBonus": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:08:28Z",
       "signupBonus": {
         "amount": 25000,
         "kind": "points",
@@ -8284,7 +8385,7 @@
         "benefits.companion-fare-certificate": "https://www.alaskaair.com/content/credit-card/visa-signature",
         "benefits.inflight-discount": "https://www.alaskaair.com/content/credit-card/visa-signature"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:14:35Z",
       "signupBonus": {
         "amount": 70000,
         "kind": "points",
@@ -8412,7 +8513,7 @@
         "benefits.global-companion-award-25k-miles": "https://www.alaskaair.com/atmosrewards/content/credit-cards/visa-summit",
         "benefits.flight-delay-voucher": "https://www.alaskaair.com/atmosrewards/content/credit-cards/visa-summit"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:14:35Z",
       "signupBonus": {
         "amount": 80000,
         "kind": "points",
@@ -8953,7 +9054,7 @@
         "earnRates.other": "https://www.discover.com/credit-cards/cash-back/it-card.html",
         "signupBonus": "https://www.discover.com/credit-cards/cash-back/it-card.html"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:14:23Z",
       "signupBonus": {
         "amount": 200,
         "kind": "cash",
@@ -8980,7 +9081,7 @@
         "baseEarnRate": "https://www.discover.com/credit-cards/travel/it-card.html",
         "rewardProgram": "https://www.discover.com/credit-cards/travel/it-card.html"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:14:23Z"
     },
     {
       "id": "apple-card",
@@ -9000,7 +9101,7 @@
         "baseEarnRate": "https://www.apple.com/apple-card/",
         "rewardProgram": "https://www.apple.com/apple-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:07:48Z"
     },
     {
       "id": "bilt-blue",
@@ -9581,7 +9682,7 @@
         "benefits.rideshare-credit": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
         "benefits.jsx-credit": "https://creditcards.chase.com/travel-credit-cards/united/united-quest"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:12:47Z"
     },
     {
       "id": "chase-southwest-rapid-rewards-plus",
@@ -9657,7 +9758,7 @@
         "earnRates.dining": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
         "signupBonus": "https://creditcards.chase.com/all-credit-cards"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:12:47Z",
       "signupBonus": {
         "amount": 50000,
         "kind": "points",
@@ -9730,7 +9831,7 @@
         "earnRates.dining": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
         "signupBonus": "https://creditcards.chase.com/all-credit-cards"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:59Z",
       "signupBonus": {
         "amount": 45000,
         "kind": "points",
@@ -9796,7 +9897,7 @@
         "earnRates.gas": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
         "signupBonus": "https://creditcards.chase.com/all-credit-cards"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:59Z",
       "signupBonus": {
         "amount": 85000,
         "kind": "points",
@@ -9862,7 +9963,7 @@
         "earnRates.streaming": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/traveler",
         "signupBonus": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/traveler"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:08Z",
       "signupBonus": {
         "amount": 80000,
         "kind": "points",
@@ -9955,7 +10056,7 @@
         "earnRates.transit": "https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards",
         "earnRates.drugstores": "https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:09:58Z"
     },
     {
       "id": "chase-ink-business-premier",
@@ -9998,7 +10099,7 @@
         "earnRates.other": "https://creditcards.chase.com/business-credit-cards/ink/premier",
         "signupBonus": "https://creditcards.chase.com/business-credit-cards/ink/premier"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:08Z",
       "signupBonus": {
         "amount": 1000,
         "kind": "cash",
@@ -10356,7 +10457,7 @@
         "benefits.gift-card-credit": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
         "signupBonus": "https://creditcards.chase.com/all-credit-cards"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:12:47Z",
       "signupBonus": {
         "amount": 150000,
         "kind": "points",
@@ -10593,7 +10694,7 @@
         "benefits.farelock-credit": "https://creditcards.chase.com/business-credit-cards/united/united-business-card",
         "signupBonus": "https://creditcards.chase.com/business-credit-cards/united/united-business-card"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:12:47Z",
       "signupBonus": {
         "amount": 90000,
         "kind": "points",
@@ -10832,7 +10933,7 @@
         "benefits.jsx-credit": "https://creditcards.chase.com/business-credit-cards/united/united-club-business",
         "benefits.farelock-credit": "https://creditcards.chase.com/business-credit-cards/united/united-club-business"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:12:47Z"
     },
     {
       "id": "chase-ihg-one-rewards-premier-business",
@@ -10975,7 +11076,7 @@
         "benefits.expensify-credit": "https://creditcards.chase.com/business-credit-cards/ihg/business-premier",
         "benefits.instacart-credit": "https://creditcards.chase.com/business-credit-cards/ihg/business-premier"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:10:08Z",
       "signupBonus": {
         "amount": 150000,
         "kind": "points",
@@ -11090,7 +11191,7 @@
         "baseEarnRate": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card",
         "rewardProgram": "https://www.citi.com/credit-cards/view-all-credit-cards"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:13:20Z"
     },
     {
       "id": "citi-simplicity",
@@ -11110,7 +11211,7 @@
         "baseEarnRate": "https://www.citi.com/credit-cards/citi-simplicity-credit-card",
         "rewardProgram": "https://www.citi.com/credit-cards/view-all-credit-cards"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:13:20Z"
     },
     {
       "id": "citi-strata",
@@ -11235,7 +11336,7 @@
         "earnRates.gas": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-credit-card",
         "signupBonus": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:14:07Z",
       "signupBonus": {
         "amount": 80000,
         "kind": "points",
@@ -11529,7 +11630,7 @@
         "earnRates.dining": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card",
         "earnRates.travel": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:14:07Z"
     },
     {
       "id": "citi-costco-anywhere-visa-business",
@@ -11577,7 +11678,7 @@
         "earnRates.dining": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-business-credit-card",
         "earnRates.travel": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-business-credit-card"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:14:07Z"
     },
     {
       "id": "citi-att-points-plus",
@@ -12107,7 +12208,7 @@
         "earnRates.groceries": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
         "signupBonus": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:08:01Z",
       "signupBonus": {
         "amount": 200,
         "kind": "cash",
@@ -12135,7 +12236,7 @@
         "rewardProgram": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
         "signupBonus": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:08:28Z",
       "signupBonus": {
         "amount": 250,
         "kind": "cash",
@@ -12162,7 +12263,7 @@
         "baseEarnRate": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/",
         "rewardProgram": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:08:01Z"
     },
     {
       "id": "bofa-customized-cash-rewards-student",
@@ -12206,7 +12307,7 @@
         "earnRates.groceries": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
         "signupBonus": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:08:28Z",
       "signupBonus": {
         "amount": 200,
         "kind": "cash",
@@ -12234,7 +12335,7 @@
         "rewardProgram": "https://www.bankofamerica.com/credit-cards/student-credit-cards/",
         "signupBonus": "https://www.bankofamerica.com/credit-cards/student-credit-cards/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:08:28Z",
       "signupBonus": {
         "amount": 250,
         "kind": "cash",
@@ -12261,7 +12362,7 @@
         "baseEarnRate": "https://www.bankofamerica.com/credit-cards/student-credit-cards/",
         "rewardProgram": "https://www.bankofamerica.com/credit-cards/student-credit-cards/"
       },
-      "lastVerified": "2026-05-08T00:00:00Z"
+      "lastVerified": "2027-01-01T13:08:28Z"
     },
     {
       "id": "bofa-customized-cash-rewards-secured",
@@ -12304,7 +12405,7 @@
         "earnRates.other": "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/",
         "earnRates.groceries": "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:08:28Z"
     },
     {
       "id": "bofa-unlimited-cash-rewards-secured",
@@ -12324,7 +12425,7 @@
         "baseEarnRate": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-secured-credit-card/",
         "rewardProgram": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-secured-credit-card/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:08:28Z"
     },
     {
       "id": "capital-one-platinum",
@@ -12344,7 +12445,7 @@
         "baseEarnRate": "https://www.capitalone.com/credit-cards/platinum/",
         "rewardProgram": "https://www.capitalone.com/credit-cards/platinum/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:08:28Z"
     },
     {
       "id": "capital-one-quicksilver",
@@ -12381,7 +12482,7 @@
         "rewardProgram": "https://www.capitalone.com/credit-cards/cash-back/quicksilver/",
         "earnRates.hotels": "https://www.capitalone.com/credit-cards/cash-back/quicksilver/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:08:42Z"
     },
     {
       "id": "capital-one-quicksilverone",
@@ -12438,7 +12539,7 @@
         "baseEarnRate": "https://www.capitalone.com/credit-cards/quicksilver-secured/",
         "rewardProgram": "https://www.capitalone.com/credit-cards/quicksilver-secured/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:08:42Z"
     },
     {
       "id": "capital-one-ventureone",
@@ -12476,7 +12577,7 @@
         "earnRates.hotels": "https://www.capitalone.com/credit-cards/ventureone/",
         "signupBonus": "https://www.capitalone.com/credit-cards/ventureone/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:09:39Z",
       "signupBonus": {
         "amount": 20000,
         "kind": "points",
@@ -12542,7 +12643,7 @@
         "earnRates.hotels": "https://www.capitalone.com/credit-cards/savor-student/",
         "signupBonus": "https://www.capitalone.com/credit-cards/savor-student/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:08:42Z",
       "signupBonus": {
         "amount": 100,
         "kind": "cash",
@@ -12587,7 +12688,7 @@
         "earnRates.hotels": "https://www.capitalone.com/credit-cards/quicksilver-student/",
         "signupBonus": "https://www.capitalone.com/credit-cards/quicksilver-student/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:08:42Z",
       "signupBonus": {
         "amount": 100,
         "kind": "cash",
@@ -12632,7 +12733,7 @@
         "earnRates.hotels": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
         "signupBonus": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:09:39Z",
       "signupBonus": {
         "amount": 750,
         "kind": "cash",
@@ -12677,7 +12778,7 @@
         "earnRates.hotels": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
         "signupBonus": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:09:39Z",
       "signupBonus": {
         "amount": 2000,
         "kind": "cash",
@@ -13193,7 +13294,7 @@
         "earnRates.gas": "https://www.discover.com/credit-cards/cash-back/chrome.html",
         "earnRates.dining": "https://www.discover.com/credit-cards/cash-back/chrome.html"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:14:23Z"
     },
     {
       "id": "discover-it-student-cash-back",
@@ -13230,7 +13331,7 @@
         "earnRates.other": "https://www.discover.com/credit-cards/student-credit-card/it-card.html",
         "signupBonus": "https://www.discover.com/credit-cards/student-credit-card/it-card.html"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:14:23Z",
       "signupBonus": {
         "amount": 100,
         "kind": "cash",
@@ -13272,7 +13373,7 @@
         "earnRates.gas": "https://www.discover.com/credit-cards/student-credit-card/chrome-card.html",
         "earnRates.dining": "https://www.discover.com/credit-cards/student-credit-card/chrome-card.html"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:14:23Z"
     },
     {
       "id": "discover-it-secured",
@@ -13349,7 +13450,7 @@
         "rewardProgram": "https://www.discover.com/credit-cards/cash-back/nhl-card.html",
         "earnRates.other": "https://www.discover.com/credit-cards/cash-back/nhl-card.html"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:14:23Z"
     },
     {
       "id": "chase-doordash-rewards-mastercard",
@@ -13408,7 +13509,7 @@
         "earnRates.dining": "https://creditcards.chase.com/cash-back-credit-cards/doordash",
         "earnRates.groceries": "https://creditcards.chase.com/cash-back-credit-cards/doordash"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:09:58Z"
     },
     {
       "id": "chase-british-airways-visa-signature",
@@ -13487,7 +13588,7 @@
         "benefits.reward-flight-statement-credits": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
         "signupBonus": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways"
       },
-      "lastVerified": "2026-12-22T02:55:55Z",
+      "lastVerified": "2027-01-01T13:09:58Z",
       "signupBonus": {
         "amount": 75000,
         "kind": "points",
@@ -13581,7 +13682,7 @@
         "earnRates.gas": "https://creditcards.chase.com/cash-back-credit-cards/instacart",
         "earnRates.streaming": "https://creditcards.chase.com/cash-back-credit-cards/instacart"
       },
-      "lastVerified": "2026-12-22T02:55:55Z"
+      "lastVerified": "2027-01-01T13:10:59Z"
     }
   ]
 }
